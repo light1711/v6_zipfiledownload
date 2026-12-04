@@ -1,0 +1,2 @@
+Optional WebAssembly solver artifacts (solver.js and solver.wasm) are generated here when you run `npm run build:wasm` with Emscripten (emsdk) installed.
+Without those binaries, the web app automatically runs its built-in TypeScript analytical field solver.

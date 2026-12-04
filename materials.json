@@ -1,0 +1,62 @@
+{
+  "version": "2026.3",
+  "note": "Representative PCB laminate, prepreg, and solder mask properties for pre-layout design.",
+  "families": {
+    "FR4": {
+      "manufacturers": ["Isola", "Panasonic", "Shengyi", "TUC"],
+      "description": "Standard FR-4 glass/epoxy, Dk 4.0-4.5, tanD 0.015-0.021",
+      "entries": [
+        { "id": "fr4-isola-370hr", "name": "Isola 370HR", "dk": 4.04, "tand": 0.021, "refFreq": 2000000000, "class": "FR4", "vendor_class": "Isola", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "fr4-panasonic-np155", "name": "Panasonic NP-155", "dk": 4.5, "tand": 0.019, "refFreq": 1000000000, "class": "FR4", "vendor_class": "Panasonic", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "fr4-generic-core", "name": "Generic FR-4 Core", "dk": 4.35, "tand": 0.02, "refFreq": 1000000000, "class": "FR4", "vendor_class": "Generic", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0, 1.6] },
+        { "id": "fr4-generic-prepreg", "name": "Generic FR-4 Prepreg", "dk": 4.2, "tand": 0.02, "refFreq": 1000000000, "class": "FR4", "vendor_class": "Generic", "type": "prepreg", "thickness_mm": [0.1, 0.2, 0.4] }
+      ]
+    },
+    "Rogers": {
+      "manufacturers": ["Rogers Corporation"],
+      "description": "PTFE/ceramic high-frequency laminates, Dk 2.2-10.2",
+      "entries": [
+        { "id": "rogers-4003c", "name": "Rogers RO4003C", "dk": 3.55, "tand": 0.0027, "refFreq": 10000000000, "class": "Rogers", "vendor_class": "Rogers", "type": "core", "thickness_mm": [0.2, 0.5, 1.0] },
+        { "id": "rogers-4350b", "name": "Rogers RO4350B", "dk": 3.66, "tand": 0.0037, "refFreq": 10000000000, "class": "Rogers", "vendor_class": "Rogers", "type": "core", "thickness_mm": [0.2, 0.5, 1.0] },
+        { "id": "rogers-3003", "name": "Rogers RO3003", "dk": 3.00, "tand": 0.0010, "refFreq": 10000000000, "class": "Rogers", "vendor_class": "Rogers", "type": "core", "thickness_mm": [0.13, 0.25, 0.5] },
+        { "id": "rogers-5880", "name": "RT/duroid 5880", "dk": 2.20, "tand": 0.0009, "refFreq": 10000000000, "class": "Rogers", "vendor_class": "Rogers", "type": "core", "thickness_mm": [0.25, 0.5, 1.0] },
+        { "id": "rogers-6010", "name": "Rogers RO6010", "dk": 10.2, "tand": 0.0023, "refFreq": 10000000000, "class": "Rogers", "vendor_class": "Rogers", "type": "core", "thickness_mm": [0.25, 0.5, 1.0] }
+      ]
+    },
+    "Isola": {
+      "manufacturers": ["Isola"],
+      "description": "Isola high-speed / RF family (FR408HR, I-Tera, Astra, Tachyon)",
+      "entries": [
+        { "id": "isola-fr408hr", "name": "Isola FR408HR", "dk": 3.68, "tand": 0.0092, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Isola", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "isola-itera", "name": "Isola I-Tera MT40", "dk": 3.45, "tand": 0.0038, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Isola", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "isola-astra", "name": "Isola Astra MT77", "dk": 3.00, "tand": 0.0017, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Isola", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "isola-tachyon", "name": "Isola Tachyon 100G", "dk": 3.02, "tand": 0.0021, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Isola", "type": "prepreg", "thickness_mm": [0.1, 0.2, 0.4] }
+      ]
+    },
+    "Panasonic": {
+      "manufacturers": ["Panasonic"],
+      "description": "Panasonic Megtron 4/6/7 series",
+      "entries": [
+        { "id": "panasonic-m4", "name": "Panasonic Megtron 4", "dk": 3.85, "tand": 0.0070, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Panasonic", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "panasonic-m6", "name": "Panasonic Megtron 6", "dk": 3.62, "tand": 0.0020, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Panasonic", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] },
+        { "id": "panasonic-m7", "name": "Panasonic Megtron 7", "dk": 3.40, "tand": 0.0015, "refFreq": 10000000000, "class": "HighSpeed", "vendor_class": "Panasonic", "type": "core", "thickness_mm": [0.1, 0.2, 0.5, 1.0] }
+      ]
+    },
+    "SolderMask": {
+      "manufacturers": ["Taiyo", "Generic"],
+      "description": "Liquid photoimageable solder mask",
+      "entries": [
+        { "id": "mask-taiyo-psr4000", "name": "Taiyo PSR-4000", "dk": 4.0, "tand": 0.025, "refFreq": 1000000000, "class": "SolderMask", "vendor_class": "Taiyo", "type": "mask", "thickness_mm": [0.02, 0.03] },
+        { "id": "mask-generic", "name": "Generic LPI Mask", "dk": 3.8, "tand": 0.025, "refFreq": 1000000000, "class": "SolderMask", "vendor_class": "Generic", "type": "mask", "thickness_mm": [0.02] }
+      ]
+    },
+    "Metal": {
+      "manufacturers": ["Generic"],
+      "description": "Copper foil (1oz = 35um)",
+      "entries": [
+        { "id": "cu-1oz", "name": "Copper 1oz", "dk": 1.0, "tand": 0.0, "refFreq": 1000000000, "class": "Metal", "vendor_class": "Generic", "type": "copper", "thickness_mm": [0.035], "conductivity_S_per_m": 5.8e7 },
+        { "id": "cu-halfoz", "name": "Copper 0.5oz", "dk": 1.0, "tand": 0.0, "refFreq": 1000000000, "class": "Metal", "vendor_class": "Generic", "type": "copper", "thickness_mm": [0.0175], "conductivity_S_per_m": 5.8e7 }
+      ]
+    }
+  }
+}
